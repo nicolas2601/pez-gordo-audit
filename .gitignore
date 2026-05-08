@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Datos (no commitear el CSV ni derivados)
+*.csv
+*.csv.gz
+*.parquet
+*.duckdb
+*.db
+*.sqlite
+*.sqlite3
+ruvector.db
+data/
+datasets/
+
+# Salidas locales / scratch
+output/
+out/
+tmp/
+*.log
+
+# Secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.yaml
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# DB locales
+ruvector.db
+agentdb.*
